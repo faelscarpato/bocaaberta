@@ -1,0 +1,26 @@
+[
+  {
+    "agency": "Ministry of Infrastructure",
+    "year": 2024,
+    "program": "Transit Expansion",
+    "archived_total": 124000000,
+    "archive_id": "ARC-TRN-2024-011",
+    "source_reference": "Open Archive A"
+  },
+  {
+    "agency": "Department of Health",
+    "year": 2024,
+    "program": "Hospital Modernization",
+    "archived_total": 89000000,
+    "archive_id": "ARC-HLT-2024-204",
+    "source_reference": "Open Archive B"
+  },
+  {
+    "agency": "Education Authority",
+    "year": 2023,
+    "program": "Rural School Connectivity",
+    "archived_total": 45500000,
+    "archive_id": "ARC-EDU-2023-118",
+    "source_reference": "Open Archive C"
+  }
+]
