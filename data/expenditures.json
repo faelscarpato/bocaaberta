@@ -1,0 +1,23 @@
+[
+  {
+    "agency": "Ministry of Infrastructure",
+    "year": 2024,
+    "reported_total": 136500000,
+    "report_id": "EXP-TRN-2024-Q4",
+    "report_source": "Official Budget Portal"
+  },
+  {
+    "agency": "Department of Health",
+    "year": 2024,
+    "reported_total": 87200000,
+    "report_id": "EXP-HLT-2024-Q4",
+    "report_source": "Official Budget Portal"
+  },
+  {
+    "agency": "Education Authority",
+    "year": 2023,
+    "reported_total": 46800000,
+    "report_id": "EXP-EDU-2023-Q4",
+    "report_source": "Official Budget Portal"
+  }
+]
