@@ -1,0 +1,26 @@
+[
+  {
+    "case_id": "CASE-TRN-24-01",
+    "case_title": "Transit expansion contracts exceed archived allocations",
+    "agency": "Ministry of Infrastructure",
+    "year": 2024,
+    "stage": "Investigation",
+    "notes": "Archived procurement releases show a lower ceiling than the reported Q4 outlay. Contract chain under review."
+  },
+  {
+    "case_id": "CASE-HLT-24-03",
+    "case_title": "Hospital modernization funding adjustments",
+    "agency": "Department of Health",
+    "year": 2024,
+    "stage": "Evidence review",
+    "notes": "Reported totals fall slightly below the archived award schedule. Verifying supplemental disbursements."
+  },
+  {
+    "case_id": "CASE-EDU-23-02",
+    "case_title": "Connectivity program delivery delays",
+    "agency": "Education Authority",
+    "year": 2023,
+    "stage": "Monitoring",
+    "notes": "Archived milestones conflict with the spending timetable in the official report."
+  }
+]
